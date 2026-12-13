@@ -17,6 +17,7 @@
   "type": "module",
   "scripts": {
     "migrate": "node --env-file-if-exists=.env src/db/migrate.ts",
+    "search": "node --env-file-if-exists=.env src/search/cli.ts",
     "sync": "node --env-file-if-exists=.env src/sync/run.ts",
     "test": "node --test \"src/**/*.test.ts\"",
     "typecheck": "tsc --noEmit",
