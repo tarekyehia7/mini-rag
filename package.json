@@ -1,0 +1,36 @@
+{
+  "name": "mini-rag",
+  "version": "1.0.0",
+  "description": "buiding mini rag to learn more by writing without agents",
+  "keywords": [
+    "rag"
+  ],
+  "homepage": "https://github.com/tarekyehia7/mini-rag#readme",
+  "bugs": {
+    "url": "https://github.com/tarekyehia7/mini-rag/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/tarekyehia7/mini-rag.git"
+  },
+  "author": "Tarek Ibrahim",
+  "type": "module",
+  "scripts": {
+    "migrate": "node --env-file-if-exists=.env src/db/migrate.ts",
+    "sync": "node --env-file-if-exists=.env src/sync/run.ts",
+    "test": "node --test \"src/**/*.test.ts\"",
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "^4.3.2",
+    "pg": "^8.23.1",
+    "pgvector": "^0.3.1",
+    "zod": "^4.6.7"
+  }
+}
